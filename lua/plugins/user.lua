@@ -5,4 +5,15 @@
 ---@type LazySpec
 return {
   { "neoclide/coc.nvim", branch = "release" },
+  -- other plugins
+  {
+    "mg979/vim-visual-multi",
+    -- optional: add custom keybindings or configuration here
+    -- config = function()
+    --   vim.g.VM_maps = {
+    --     ["Find"] = "<C-n>",
+    --     -- etc.
+    --   }
+    -- end,
+  },
 }
