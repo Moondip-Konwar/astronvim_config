@@ -13,16 +13,26 @@ return {
     config = function() require("lsp_signature").setup() end,
   },
 
+  {
+    "mg979/vim-visual-multi",
+    lazy = false, -- load immediately; optional but recommended
+  },
+  {
+    "echasnovski/mini.surround",
+    version = "*",
+    config = function() require("mini.surround").setup() end,
+  },
+
   -- == Examples of Overriding Plugins ==
 
   -- customize alpha options
-  {
-    "goolord/alpha-nvim",
-    opts = function(_, opts)
-      -- customize the dashboard header
-      return opts
-    end,
-  },
+  -- {
+  -- "goolord/alpha-nvim",
+  -- opts = function(_, opts)
+  -- customize the dashboard header
+  -- return opts
+  -- end,
+  -- },
 
   -- You can disable default plugins as follows:
   { "max397574/better-escape.nvim", enabled = false },

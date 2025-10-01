@@ -10,7 +10,6 @@ return {
       "lua",
       "vim",
       "wgsl",
-      "help",
       "query",
       "html",
       "json",
