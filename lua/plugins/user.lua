@@ -18,6 +18,9 @@ return {
     lazy = false, -- load immediately; optional but recommended
   },
   {
+    "https://github.com/github/copilot.vim.git",
+  },
+  {
     "echasnovski/mini.surround",
     version = "*",
     config = function() require("mini.surround").setup() end,
