@@ -18,7 +18,9 @@ return {
     lazy = false, -- load immediately; optional but recommended
   },
   {
-    "https://github.com/github/copilot.vim.git",
+    "github/copilot.vim",
+    lazy = true,
+    cmd = { "Copilot", "CopilotSetup" }, -- only load when these commands are run
   },
   {
     "echasnovski/mini.surround",
