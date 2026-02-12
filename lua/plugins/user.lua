@@ -86,7 +86,15 @@ return {
   {
     "github/copilot.vim",
     lazy = true,
-    cmd = { "Copilot", "CopilotSetup" }, -- only load when these commands are run
+    cmd = { "Copilot", "CopilotSetup" },
+    config = function()
+      -- Copilot: hands OFF my Tab key
+      vim.g.copilot_no_tab_map = true
+
+vim.keymap.set("i", "<C-j>", 'copilot#Accept("<CR>")',
+  { expr = true, silent = true, replace_keycodes = false })
+
+    end,
   },
   {
     "echasnovski/mini.surround",
